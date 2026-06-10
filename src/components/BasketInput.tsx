@@ -1,0 +1,1 @@
+export default function BasketInput({value,onChange}:{value:string;onChange:(v:string)=>void}){return <textarea rows={10} style={{width:'100%'}} value={value} onChange={e=>onChange(e.target.value)}/>;}

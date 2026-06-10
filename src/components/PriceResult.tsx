@@ -1,0 +1,1 @@
+export default function PriceResult({total}:{total:number|null}){return total===null?null:<h2>Total: {total} €</h2>;}
